@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Soledad Theme Replica
+
+A responsive replica of the **Soledad** multi-concept blog & magazine WordPress theme demo, rebuilt with modern tooling for ThemeForest-style showcases.
+
+## Tech Stack
+
+- **Next.js 15** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion** (hero slider, scroll reveals, hover interactions)
+- **Lucide React** (icons)
+- **Picsum Photos** (reliable, always-working image URLs)
+
+## Features
+
+- Sticky header with mobile menu & search
+- Auto-rotating hero slider with manual controls
+- Category navigation tabs
+- Magazine layout sections: Lifestyle, Fashion, Health, Style, Videos, Latest Posts
+- Featured tech band (dark section)
+- Sticky sidebar with popular posts & subscribe widget
+- Fully responsive from mobile to desktop
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+cd soledad-theme
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/              # Next.js pages & global styles
+├── components/
+│   ├── home/         # Homepage sections
+│   ├── layout/       # Header, Footer, Sidebar
+│   └── ui/           # Reusable cards & UI primitives
+└── lib/              # Mock data, types, utilities
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a **design replica** for portfolio/ThemeForest preview purposes. Content uses placeholder photos from [picsum.photos](https://picsum.photos).
